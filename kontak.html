@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Probestore — pilihan gadget dan aksesori teknologi."><title>Kontak | Probestore</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css"><script src="assets/js/app.js" defer></script></head><body><header class="site-header">
+<a class="brand" href="index.html"><span class="brand-mark">P</span>probe<span>store.</span></a>
+<nav class="main-nav" aria-label="Navigasi utama">
+<a href="index.html">Beranda</a><a href="produk.html">Produk</a><a href="tentang.html">Tentang</a><a href="promo.html">Promo</a><a href="kontak.html">Kontak</a>
+</nav>
+<button class="cart-button" id="open-cart" aria-label="Buka keranjang"><span class="cart-icon">▢</span><span>Keranjang</span><b id="cart-count">0</b></button>
+</header><main class="page-main"><section class="page-intro"><p class="eyebrow">WE'RE HERE TO HELP</p><h1>Hubungi <em>kami.</em></h1><p>Punya pertanyaan seputar produk atau pesanan? Kirim pesan melalui formulir berikut.</p></section>
+<section class="contact-layout"><div class="contact-info"><h2>Let's talk.</h2><p>Kami siap menerima pertanyaan dan masukan untuk Probestore.</p><div class="contact-detail"><span>EMAIL</span><b>hello@probestore.test</b></div><div class="contact-detail"><span>JAM LAYANAN</span><b>Senin–Jumat, 09.00–17.00</b></div></div>
+<form class="contact-form" id="contact-form"><label>Nama<input name="contact-name" required placeholder="Nama kamu"></label><label>Email<input name="contact-email" type="email" required placeholder="email@contoh.com"></label><label>Pesan<textarea name="contact-message" rows="5" required placeholder="Tulis pesanmu..."></textarea></label><button class="primary-button" type="submit">Kirim pesan <span>↗</span></button><p id="contact-message" class="form-message" aria-live="polite"></p></form></section></main><footer id="footer"><a class="brand" href="index.html"><span class="brand-mark">P</span>probe<span>store.</span></a><p>© 2026 Probestore. Made for everyday tech.</p><a href="kontak.html">Hubungi kami ↗</a></footer><div class="overlay" id="overlay"></div>
+<aside class="cart-drawer" id="cart-drawer" aria-label="Keranjang belanja" aria-hidden="true">
+<div class="drawer-heading"><div><p class="eyebrow">YOUR SELECTION</p><h2>Keranjang</h2></div><button class="icon-button" id="close-cart" aria-label="Tutup">×</button></div>
+<div class="cart-items" id="cart-items"><p class="empty-cart">Keranjangmu masih kosong.</p></div>
+<div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><strong id="cart-subtotal">Rp0</strong></div>
+<button class="primary-button checkout-button" id="checkout-button" disabled>Lanjut checkout <span>→</span></button>
+<small>Ongkir dihitung saat konfirmasi pesanan.</small></div></aside>
+<div class="modal-backdrop" id="checkout-modal"><section class="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+<div class="drawer-heading"><div><p class="eyebrow">ALMOST THERE</p><h2 id="checkout-title">Checkout</h2></div><button class="icon-button" id="close-checkout" aria-label="Tutup">×</button></div>
+<form id="checkout-form">
+<label>Nama lengkap<input name="name" required maxlength="100" autocomplete="name"></label>
+<label>Email<input name="email" type="email" required maxlength="150" autocomplete="email"></label>
+<label>Nomor WhatsApp<input name="phone" required maxlength="20" autocomplete="tel"></label>
+<label>Alamat pengiriman<textarea name="address" required maxlength="500" rows="3"></textarea></label>
+<label>Metode pembayaran<select name="payment" required><option value="COD">Bayar di tempat (COD)</option><option value="Transfer bank">Transfer bank</option></select></label>
+<div class="checkout-total"><span>Total pesanan</span><strong id="checkout-total">Rp0</strong></div>
+<button class="primary-button checkout-button" type="submit">Buat pesanan <span>→</span></button><p id="form-message" class="form-message" aria-live="polite"></p>
+</form></section></div><div class="toast" id="toast" role="status"></div></body></html>

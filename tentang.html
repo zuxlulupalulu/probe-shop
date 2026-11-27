@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Probestore — pilihan gadget dan aksesori teknologi."><title>Tentang | Probestore</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css"><script src="assets/js/app.js" defer></script></head><body><header class="site-header">
+<a class="brand" href="index.html"><span class="brand-mark">P</span>probe<span>store.</span></a>
+<nav class="main-nav" aria-label="Navigasi utama">
+<a href="index.html">Beranda</a><a href="produk.html">Produk</a><a href="tentang.html">Tentang</a><a href="promo.html">Promo</a><a href="kontak.html">Kontak</a>
+</nav>
+<button class="cart-button" id="open-cart" aria-label="Buka keranjang"><span class="cart-icon">▢</span><span>Keranjang</span><b id="cart-count">0</b></button>
+</header><main class="page-main"><section class="page-intro"><p class="eyebrow">WHO WE ARE</p><h1>Tentang <em>Probestore.</em></h1><p>Tempat sederhana untuk menemukan teknologi yang mendukung keseharian.</p></section>
+<section class="about-layout"><div class="about-card"><span class="about-icon">P.</span><h2>Teknologi jadi lebih dekat.</h2><p>Probestore adalah konsep toko online gadget dan aksesori yang mengutamakan pengalaman belanja praktis, tampilan yang nyaman, dan pilihan produk untuk kebutuhan sehari-hari.</p></div>
+<div class="about-points"><article><b>01 / Pilihan praktis</b><p>Koleksi produk disusun agar mudah ditemukan.</p></article><article><b>02 / Pengalaman simpel</b><p>Cari produk, masukkan ke keranjang, lalu checkout.</p></article><article><b>03 / Terus berkembang</b><p>Kami ingin membuat pengalaman belanja digital semakin mudah.</p></article></div></section>
+<section class="benefit-strip"><div><span>↗</span><p><b>Produk pilihan</b><small>Kualitas terkurasi</small></p></div><div><span>⌁</span><p><b>Belanja praktis</b><small>Proses simpel & cepat</small></p></div><div><span>♡</span><p><b>Layanan ramah</b><small>Siap bantu kebutuhanmu</small></p></div></section></main><footer id="footer"><a class="brand" href="index.html"><span class="brand-mark">P</span>probe<span>store.</span></a><p>© 2026 Probestore. Made for everyday tech.</p><a href="kontak.html">Hubungi kami ↗</a></footer><div class="overlay" id="overlay"></div>
+<aside class="cart-drawer" id="cart-drawer" aria-label="Keranjang belanja" aria-hidden="true">
+<div class="drawer-heading"><div><p class="eyebrow">YOUR SELECTION</p><h2>Keranjang</h2></div><button class="icon-button" id="close-cart" aria-label="Tutup">×</button></div>
+<div class="cart-items" id="cart-items"><p class="empty-cart">Keranjangmu masih kosong.</p></div>
+<div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><strong id="cart-subtotal">Rp0</strong></div>
+<button class="primary-button checkout-button" id="checkout-button" disabled>Lanjut checkout <span>→</span></button>
+<small>Ongkir dihitung saat konfirmasi pesanan.</small></div></aside>
+<div class="modal-backdrop" id="checkout-modal"><section class="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+<div class="drawer-heading"><div><p class="eyebrow">ALMOST THERE</p><h2 id="checkout-title">Checkout</h2></div><button class="icon-button" id="close-checkout" aria-label="Tutup">×</button></div>
+<form id="checkout-form">
+<label>Nama lengkap<input name="name" required maxlength="100" autocomplete="name"></label>
+<label>Email<input name="email" type="email" required maxlength="150" autocomplete="email"></label>
+<label>Nomor WhatsApp<input name="phone" required maxlength="20" autocomplete="tel"></label>
+<label>Alamat pengiriman<textarea name="address" required maxlength="500" rows="3"></textarea></label>
+<label>Metode pembayaran<select name="payment" required><option value="COD">Bayar di tempat (COD)</option><option value="Transfer bank">Transfer bank</option></select></label>
+<div class="checkout-total"><span>Total pesanan</span><strong id="checkout-total">Rp0</strong></div>
+<button class="primary-button checkout-button" type="submit">Buat pesanan <span>→</span></button><p id="form-message" class="form-message" aria-live="polite"></p>
+</form></section></div><div class="toast" id="toast" role="status"></div></body></html>
