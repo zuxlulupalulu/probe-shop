@@ -5,12 +5,15 @@ session_start();
 header('Content-Type: application/json; charset=utf-8');
 
 $products = [
-    ['id'=>1,'name'=>'Studio Wireless','category'=>'Audio','price'=>459000,'old_price'=>599000,'image'=>'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=80','description'=>'Headphone wireless dengan suara jernih dan desain minimal.','tag'=>'BEST SELLER'],
-    ['id'=>2,'name'=>'Pulse Smartwatch','category'=>'Gadget','price'=>729000,'old_price'=>899000,'image'=>'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=80','description'=>'Pantau aktivitas harian dengan tampilan yang elegan.','tag'=>'POPULAR'],
-    ['id'=>3,'name'=>'Orbit Speaker','category'=>'Audio','price'=>389000,'old_price'=>null,'image'=>'https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=700&q=80','description'=>'Speaker compact untuk menemani waktu santaimu.','tag'=>null],
-    ['id'=>4,'name'=>'Core Mechanical','category'=>'Aksesori','price'=>649000,'old_price'=>749000,'image'=>'https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=700&q=80','description'=>'Keyboard mekanikal untuk setup kerja dan gaming.','tag'=>'LIMITED'],
-    ['id'=>5,'name'=>'Nova Earbuds','category'=>'Audio','price'=>299000,'old_price'=>null,'image'=>'https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=700&q=80','description'=>'Earbuds ringan dengan charging case ringkas.','tag'=>null],
-    ['id'=>6,'name'=>'Flex Powerbank','category'=>'Aksesori','price'=>219000,'old_price'=>269000,'image'=>'https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?auto=format&fit=crop&w=700&q=80','description'=>'Daya tambahan praktis untuk mobilitas tinggi.','tag'=>null],
+    ['id'=>1,'name'=>'Black Shark 3 Pro','category'=>'Gadget','price'=>2499000,'old_price'=>null,'image'=>'assets/images/black-shark.jpg','description'=>'Gaming smartphone dengan desain futuristik dan performa tangguh.','tag'=>'GAMING PHONE'],
+    ['id'=>2,'name'=>'iPhone 17 Pro','category'=>'Gadget','price'=>21999000,'old_price'=>null,'image'=>'assets/images/iphone-17-pro.jpg','description'=>'Smartphone premium dengan desain elegan dan warna Cosmic Orange.','tag'=>'PREMIUM'],
+    ['id'=>3,'name'=>'RedMagic 11 Pro','category'=>'Gadget','price'=>14999000,'old_price'=>null,'image'=>'assets/images/redmagic.jpg','description'=>'Gaming smartphone dengan tampilan futuristik dan aksen gaming.','tag'=>'BEST GAMING'],
+    ['id'=>4,'name'=>'Apple Watch Series 11','category'=>'Gadget','price'=>6499000,'old_price'=>null,'image'=>'assets/images/apple-watch.jpg','description'=>'Smartwatch minimalis untuk aktivitas dan gaya hidup modern.','tag'=>'SMART WATCH'],
+    ['id'=>5,'name'=>'YUNZII AL66 Keyboard','category'=>'Aksesori','price'=>1299000,'old_price'=>null,'image'=>'assets/images/yunzii-al66.jpg','description'=>'Wireless mechanical keyboard dengan desain compact dan RGB.','tag'=>'MECHANICAL'],
+    ['id'=>6,'name'=>'Black Paisley Bandana','category'=>'Aksesori','price'=>39000,'old_price'=>null,'image'=>'assets/images/bandana.jpg','description'=>'Bandana hitam dengan motif paisley klasik untuk streetwear.','tag'=>'STREETWEAR'],
+    ['id'=>7,'name'=>'Gothic Wallet Chain','category'=>'Aksesori','price'=>89000,'old_price'=>null,'image'=>'assets/images/wallet-chain.jpg','description'=>'Rantai celana dengan aksen bandana untuk tampilan alternatif.','tag'=>'GOTHIC STYLE'],
+    ['id'=>8,'name'=>'8-Ball Keychain','category'=>'Aksesori','price'=>49000,'old_price'=>null,'image'=>'assets/images/keychain.jpg','description'=>'Gantungan kunci dengan kombinasi dadu dan bola billiard.','tag'=>'ACCESSORY'],
+    ['id'=>9,'name'=>'Gothic Black Sunglasses','category'=>'Aksesori','price'=>129000,'old_price'=>null,'image'=>'assets/images/gothic-glasses.jpg','description'=>'Kacamata hitam dengan desain gothic yang unik dan bold.','tag'=>'LIMITED STYLE'],
 ];
 
 function respond(array $data, int $status = 200): never {
